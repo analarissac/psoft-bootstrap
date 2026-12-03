@@ -1,4 +1,4 @@
-gitpackage atv7;
+package atv7;
 
 import java.util.Collections;
 import java.util.HashMap;
